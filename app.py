@@ -277,7 +277,7 @@ app.layout = html.Div([
         dcc.Upload(
             id="upload-data",
             children=html.Div([
-                "Déposez le fichier excel ici ou",
+                "Déposez le fichier excel ici ou ",
                 html.A("sélectionnez le fichier")
             ]),
             accept=".xlsx,.xlsm",
